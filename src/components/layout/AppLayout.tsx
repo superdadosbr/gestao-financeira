@@ -25,7 +25,7 @@ export function AppLayout({ children }: AppLayoutProps) {
               <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary">
                 <span className="text-lg font-bold text-primary-foreground">₿</span>
               </div>
-              <span className="text-xl font-semibold tracking-tight">FinControl</span>
+              <span className="text-xl font-semibold tracking-tight">Gestão Financeira</span>
             </Link>
             
             <nav className="flex items-center gap-1">
